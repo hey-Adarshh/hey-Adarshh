@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#1a1150"/>
+      <stop offset=".55" stop-color="#0e0a2e"/>
+      <stop offset="1" stop-color="#07061a"/>
+    </radialGradient>
+
+    <linearGradient id="edge" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
+      <stop offset="0" stop-color="#7c5cff"/>
+      <stop offset=".35" stop-color="#5ee7ff"/>
+      <stop offset=".7" stop-color="#8f6bff"/>
+      <stop offset="1" stop-color="#5ee7ff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;450 0;0 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="name" x1="300" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
+      <stop offset="0" stop-color="#6c8cff"/>
+      <stop offset=".35" stop-color="#3ee8b5"/>
+      <stop offset=".7" stop-color="#8f6bff"/>
+      <stop offset="1" stop-color="#5ee7ff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;300 0;0 0" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- jagged electric edge + glow -->
+    <filter id="electric" x="-5%" y="-10%" width="110%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4" result="noise">
+        <animate attributeName="baseFrequency" values="0.03;0.045;0.034;0.05;0.03" dur="1.4s" repeatCount="indefinite"/>
+      </feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="11" xChannelSelector="R" yChannelSelector="G" result="zap"/>
+      <feGaussianBlur in="zap" stdDeviation="4" result="glow"/>
+      <feMerge>
+        <feMergeNode in="glow"/>
+        <feMergeNode in="glow"/>
+        <feMergeNode in="zap"/>
+      </feMerge>
+    </filter>
+
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="7" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="bolt" x="-50%" y="-10%" width="200%" height="120%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <style>
+      .label { font: 700 13px Consolas, Menlo, "DejaVu Sans Mono", monospace; letter-spacing: 6px; fill: #2ee6a8; }
+      .name  { font: 800 84px "Segoe UI", "Trebuchet MS", "Helvetica Neue", Arial, sans-serif; letter-spacing: 4px; fill: url(#name); }
+      .sub   { font: 600 15px "Segoe UI", "Trebuchet MS", "Helvetica Neue", Arial, sans-serif; letter-spacing: 3.5px; fill: #c9d1ff; }
+    </style>
+  </defs>
+
+  <!-- card -->
+  <rect x="10" y="10" width="880" height="280" rx="26" fill="url(#bg)"/>
+
+  <!-- stars -->
+  <g fill="#ffffff">
+    <circle cx="120" cy="52" r="1.3" opacity=".7"><animate attributeName="opacity" values=".2;.9;.2" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="232" cy="128" r="1" opacity=".5"><animate attributeName="opacity" values=".6;.1;.6" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="298" cy="62" r="1.2" opacity=".6"><animate attributeName="opacity" values=".1;.8;.1" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="354" cy="250" r="1.4" opacity=".7"><animate attributeName="opacity" values=".8;.2;.8" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="486" cy="58" r="1" opacity=".5"><animate attributeName="opacity" values=".2;.7;.2" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="604" cy="246" r="1.2" opacity=".6"><animate attributeName="opacity" values=".7;.1;.7" dur="3.3s" repeatCount="indefinite"/></circle>
+    <circle cx="640" cy="72" r="1.5" opacity=".8"><animate attributeName="opacity" values=".3;1;.3" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="694" cy="112" r="1" opacity=".5"><animate attributeName="opacity" values=".1;.6;.1" dur="4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="760" cy="226" r="1.2" opacity=".6"><animate attributeName="opacity" values=".6;.2;.6" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="808" cy="150" r="1.4" opacity=".7"><animate attributeName="opacity" values=".2;.9;.2" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="840" cy="70" r="1" opacity=".5"><animate attributeName="opacity" values=".7;.2;.7" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="86" cy="186" r="1.1" opacity=".6"><animate attributeName="opacity" values=".1;.7;.1" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="420" cy="232" r="1" opacity=".4"><animate attributeName="opacity" values=".5;.1;.5" dur="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="560" cy="40" r="1.1" opacity=".5"><animate attributeName="opacity" values=".2;.8;.2" dur="3.7s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- electric border: soft outer haze + jagged core -->
+  <rect x="34" y="30" width="832" height="240" rx="20" fill="none" stroke="url(#edge)" stroke-width="10" opacity=".25" filter="url(#soft)"/>
+  <rect x="34" y="30" width="832" height="240" rx="20" fill="none" stroke="url(#edge)" stroke-width="3" filter="url(#electric)"/>
+
+  <!-- corner brackets -->
+  <g fill="none" stroke="#2ee6a8" stroke-width="2.5" stroke-linecap="square">
+    <path d="M64 86V60H90"/>
+    <path d="M810 60H836V86"/>
+    <path d="M64 214V240H90"/>
+    <path d="M810 240H836V214"/>
+  </g>
+
+  <!-- lightning bolts -->
+  <polyline points="122,62 152,124 128,132 162,198 140,206 172,252" fill="none" stroke="#2bb5a0" stroke-width="2" stroke-linejoin="round" filter="url(#bolt)" opacity=".5">
+    <animate attributeName="opacity" values=".15;.7;.2;.15;.85;.3;.15" dur="3.2s" repeatCount="indefinite"/>
+  </polyline>
+  <polyline points="778,62 748,124 772,132 738,198 760,206 728,252" fill="none" stroke="#7c5cff" stroke-width="2" stroke-linejoin="round" filter="url(#bolt)" opacity=".5">
+    <animate attributeName="opacity" values=".7;.2;.15;.8;.2;.6;.7" dur="2.7s" repeatCount="indefinite"/>
+  </polyline>
+
+  <!-- text -->
+  <text class="label" x="450" y="104" text-anchor="middle">&#8249; ADARSH &#8250;<animate attributeName="opacity" values="0;1" dur=".8s"/></text>
+  <text class="name" x="450" y="182" text-anchor="middle" filter="url(#soft)">Adarsh<animate attributeName="opacity" values="0;0;1" keyTimes="0;.25;1" dur="1.2s"/></text>
+
+  <g>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;.5;1" dur="1.4s"/>
+    <circle cx="330" cy="206" r="2.5" fill="#5ee7ff"/>
+    <line x1="340" y1="206" x2="570" y2="206" stroke="#6c8cff" stroke-width="2" stroke-dasharray="9 6">
+      <animate attributeName="stroke-dashoffset" values="0;-30" dur="1.2s" repeatCount="indefinite"/>
+    </line>
+  </g>
+
+  <text class="sub" x="450" y="240" text-anchor="middle">Full Stack Developer &#183; Frontend + Backend<animate attributeName="opacity" values="0;0;1" keyTimes="0;.55;1" dur="1.6s"/></text>
+</svg>
