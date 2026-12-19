@@ -1,6 +1,12 @@
 <!-- header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:1f6feb,100:a371f7&height=220&section=header&text=Hey,%20I'm%20Adarsh&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%E2%80%A2%20Frontend%20%2B%20Backend&descAlignY=58&descSize=18" width="100%" alt="header"/>
+  <img src="./assets/header-neon.svg" width="100%" alt="Adarsh - Full Stack Developer"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hey-Adarshh?tab=repositories">
+    <img src="https://img.shields.io/badge/-PORTFOLIO-7c5cff?style=for-the-badge" alt="portfolio"/>
+  </a>
 </p>
 
 <p align="center">
