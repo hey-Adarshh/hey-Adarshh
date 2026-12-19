@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="54" viewBox="0 0 880 54">
+  <defs>
+    <linearGradient id="fl" x1="40" y1="0" x2="303.6" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7c5cff" stop-opacity="0"/><stop offset="1" stop-color="#5ee7ff"/>
+    </linearGradient>
+    <linearGradient id="fr" x1="576.4" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5ee7ff"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="g" x="-10%" y="-100%" width="120%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#g)">
+    <rect x="40" y="26" width="263.6" height="2" fill="url(#fl)"/>
+    <rect x="576.4" y="26" width="263.6" height="2" fill="url(#fr)"/>
+    <rect x="299.6" y="23" width="8" height="8" fill="#2ee6a8" transform="rotate(45 303.6 27)"/>
+    <rect x="572.4" y="23" width="8" height="8" fill="#2ee6a8" transform="rotate(45 576.4 27)"/>
+    <text x="440" y="32" text-anchor="middle" font-family='Consolas, Menlo, Monaco, "DejaVu Sans Mono", "Courier New", monospace' font-size="15" font-weight="700" letter-spacing="6" fill="#2ee6a8">‹ GITHUB STATS ›</text>
+  </g>
+</svg>
