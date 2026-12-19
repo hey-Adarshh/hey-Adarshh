@@ -103,15 +103,10 @@ function infoLines(s) {
 }
 
 const THEMES = {
-  dark: {
-    bg: "#0d1117", bar: "#161b22", border: "#30363d", title: "#8b949e",
-    k: "#ffa657", v: "#a5d6ff", d: "#484f58", h: "#58a6ff", prompt: "#3fb950",
-    grad: ["#58a6ff", "#a371f7", "#f778ba"],
-  },
-  light: {
-    bg: "#f6f8fa", bar: "#eaeef2", border: "#d0d7de", title: "#57606a",
-    k: "#953800", v: "#0a3069", d: "#afb8c1", h: "#0969da", prompt: "#1a7f37",
-    grad: ["#0969da", "#8250df", "#bf3989"],
+  neon: {
+    bg: "#0e0a2e", bar: "#151140", border: "url(#edge)", title: "#8b86b8",
+    k: "#8f6bff", v: "#c9d1ff", d: "#2e2766", h: "#5ee7ff", prompt: "#2ee6a8",
+    grad: ["#5ee7ff", "#7c5cff", "#2ee6a8"],
   },
 };
 
@@ -140,6 +135,9 @@ function build(theme, stats) {
     <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="30" y1="${TOP}" x2="${30 + 48 * CHAR}" y2="${TOP + ascii.length * LH}">
       <stop offset="0" stop-color="${t.grad[0]}"/><stop offset=".55" stop-color="${t.grad[1]}"/><stop offset="1" stop-color="${t.grad[2]}"/>
     </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c5cff"/><stop offset=".5" stop-color="#5ee7ff"/><stop offset="1" stop-color="#7c5cff"/>
+    </linearGradient>
   </defs>
   <style>
     text { font-family: Consolas, Menlo, Monaco, "DejaVu Sans Mono", "Courier New", monospace; font-size: ${FONT}px; fill: ${t.v}; white-space: pre; }
@@ -152,8 +150,9 @@ function build(theme, stats) {
     @keyframes in { to { opacity: 1; } }
     @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
   </style>
-  <rect x=".5" y=".5" width="${width - 1}" height="${height - 1}" rx="12" fill="${t.bg}" stroke="${t.border}"/>
-  <path d="M.5 12.5a12 12 0 0 1 12-12h${width - 25}a12 12 0 0 1 12 12v18h-${width - 1}z" fill="${t.bar}"/>
+  <rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="16" fill="${t.bg}"/>
+  <path d="M1 17a16 16 0 0 1 16-16h${width - 34}a16 16 0 0 1 16 16v14h-${width - 2}z" fill="${t.bar}"/>
+  <rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="16" fill="none" stroke="${t.border}" stroke-width="1.5" stroke-opacity=".8"/>
   <circle cx="22" cy="16" r="6" fill="#ff5f56"/><circle cx="42" cy="16" r="6" fill="#ffbd2e"/><circle cx="62" cy="16" r="6" fill="#27c93f"/>
   <text class="t" x="${width / 2}" y="20" text-anchor="middle">adarsh@github: ~/profile</text>
   <g xml:space="preserve">
@@ -172,13 +171,11 @@ function build(theme, stats) {
     stats = await getStats();
   } catch (e) {
     console.log("stats failed:", e.message);
-    if (fs.existsSync(path.join(root, "assets", "card-dark.svg"))) {
+    if (fs.existsSync(path.join(root, "assets", "card.svg"))) {
       console.log("keeping the existing card");
       return;
     }
   }
-  for (const theme of Object.keys(THEMES)) {
-    fs.writeFileSync(path.join(root, "assets", `card-${theme}.svg`), build(theme, stats));
-  }
+  fs.writeFileSync(path.join(root, "assets", "card.svg"), build("neon", stats));
   console.log("card updated", stats ? `(${stats.repos} repos, ${stats.commits} commits)` : "(no stats)");
 })();

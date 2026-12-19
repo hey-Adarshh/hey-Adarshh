@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="969" height="526" viewBox="0 0 969 526">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="30" y1="62" x2="426" y2="480">
+      <stop offset="0" stop-color="#5ee7ff"/><stop offset=".55" stop-color="#7c5cff"/><stop offset="1" stop-color="#2ee6a8"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c5cff"/><stop offset=".5" stop-color="#5ee7ff"/><stop offset="1" stop-color="#7c5cff"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: Consolas, Menlo, Monaco, "DejaVu Sans Mono", "Courier New", monospace; font-size: 15px; fill: #c9d1ff; white-space: pre; }
+    .a { fill: url(#g); }
+    .k { fill: #8f6bff; } .v { fill: #c9d1ff; } .d { fill: #2e2766; } .h { fill: #5ee7ff; font-weight: 700; }
+    .t { fill: #8b86b8; font-size: 13px; }
+    .p { fill: #2ee6a8; font-weight: 700; }
+    .l { opacity: 0; animation: in .45s ease forwards; }
+    .c { fill: #c9d1ff; animation: blink 1s steps(1) infinite; }
+    @keyframes in { to { opacity: 1; } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  </style>
+  <rect x="1" y="1" width="967" height="524" rx="16" fill="#0e0a2e"/>
+  <path d="M1 17a16 16 0 0 1 16-16h935a16 16 0 0 1 16 16v14h-967z" fill="#151140"/>
+  <rect x="1" y="1" width="967" height="524" rx="16" fill="none" stroke="url(#edge)" stroke-width="1.5" stroke-opacity=".8"/>
+  <circle cx="22" cy="16" r="6" fill="#ff5f56"/><circle cx="42" cy="16" r="6" fill="#ffbd2e"/><circle cx="62" cy="16" r="6" fill="#27c93f"/>
+  <text class="t" x="484.5" y="20" text-anchor="middle">adarsh@github: ~/profile</text>
+  <g xml:space="preserve">
+    <text class="l a" x="30" y="62" style="animation-delay:0.00s"></text>
+    <text class="l a" x="30" y="81" style="animation-delay:0.04s">               .:--==========--:.</text>
+    <text class="l a" x="30" y="100" style="animation-delay:0.08s">           .-===-:..        ..:-===-.</text>
+    <text class="l a" x="30" y="119" style="animation-delay:0.12s">         -=+-:                    .-=+-.</text>
+    <text class="l a" x="30" y="138" style="animation-delay:0.16s">       -+=:                          :=+-.</text>
+    <text class="l a" x="30" y="157" style="animation-delay:0.20s">     :++:                              :++:</text>
+    <text class="l a" x="30" y="176" style="animation-delay:0.24s">    -*=              +++++-              =*=</text>
+    <text class="l a" x="30" y="195" style="animation-delay:0.28s">   -*=              +*+*++*:              =*=</text>
+    <text class="l a" x="30" y="214" style="animation-delay:0.32s">  :*+              =*+*=+*+*:              +*:</text>
+    <text class="l a" x="30" y="233" style="animation-delay:0.36s">  +*-             -***+ :****.             -*+</text>
+    <text class="l a" x="30" y="252" style="animation-delay:0.40s">  **:            -****.  =#***.            .**.</text>
+    <text class="l a" x="30" y="271" style="animation-delay:0.44s">  *#:           :#***.    =****            .#*.</text>
+    <text class="l a" x="30" y="290" style="animation-delay:0.48s">  +#=          .***#*======#**#+           -#*</text>
+    <text class="l a" x="30" y="309" style="animation-delay:0.52s">  :#*          *#*############*#+          *#-</text>
+    <text class="l a" x="30" y="328" style="animation-delay:0.56s">   +%+        +###*.........-####=        +%+</text>
+    <text class="l a" x="30" y="347" style="animation-delay:0.60s">    +%*      +%#%#.          -%%%%=      +%+</text>
+    <text class="l a" x="30" y="366" style="animation-delay:0.64s">     =%#-   .====:            -====    :#%=</text>
+    <text class="l a" x="30" y="385" style="animation-delay:0.68s">      .*%#-                          -#%*.</text>
+    <text class="l a" x="30" y="404" style="animation-delay:0.72s">        .+%%*-.                  .-+%%*:</text>
+    <text class="l a" x="30" y="423" style="animation-delay:0.76s">           -*%%#*=-:.      ..:=+#%%*-</text>
+    <text class="l a" x="30" y="442" style="animation-delay:0.80s">              .-+*############*+-.</text>
+    <text class="l a" x="30" y="461" style="animation-delay:0.84s">                     ......</text>
+    <text class="l" x="460" y="62" style="animation-delay:0.35s"><tspan class="h">adarsh</tspan><tspan class="d">@</tspan><tspan class="h">github</tspan><tspan class="d"> --------------------------------------------</tspan></text>
+    <text class="l" x="460" y="81" style="animation-delay:0.42s"><tspan class="k">Role</tspan>:<tspan class="d"> ............................... </tspan><tspan class="v">Full Stack Developer</tspan></text>
+    <text class="l" x="460" y="100" style="animation-delay:0.49s"><tspan class="k">Uptime</tspan>:<tspan class="d"> ................................. </tspan><tspan class="v">7 months, 7 days</tspan></text>
+    <text class="l" x="460" y="119" style="animation-delay:0.56s"><tspan class="k">Host</tspan>:<tspan class="d"> ............................. </tspan><tspan class="v">github.com/hey-Adarshh</tspan></text>
+    <text class="l" x="460" y="138" style="animation-delay:0.63s"><tspan class="k">Kernel</tspan>:<tspan class="d"> .......................... </tspan><tspan class="v">JavaScript / TypeScript</tspan></text>
+    <text class="l" x="460" y="157" style="animation-delay:0.70s"><tspan class="k">IDE</tspan>:<tspan class="d"> ............................................. </tspan><tspan class="v">VS Code</tspan></text>
+    <text class="l" x="460" y="195" style="animation-delay:0.84s"><tspan class="k">Languages.Programming</tspan>:<tspan class="d"> ............ </tspan><tspan class="v">JavaScript, TypeScript</tspan></text>
+    <text class="l" x="460" y="214" style="animation-delay:0.91s"><tspan class="k">Languages.Markup</tspan>:<tspan class="d"> .................... </tspan><tspan class="v">HTML, CSS, Markdown</tspan></text>
+    <text class="l" x="460" y="233" style="animation-delay:0.98s"><tspan class="k">Frontend</tspan>:<tspan class="d"> ....................... </tspan><tspan class="v">React, Next.js, Tailwind</tspan></text>
+    <text class="l" x="460" y="252" style="animation-delay:1.05s"><tspan class="k">Backend</tspan>:<tspan class="d"> .......................... </tspan><tspan class="v">Node.js, Express, REST</tspan></text>
+    <text class="l" x="460" y="271" style="animation-delay:1.12s"><tspan class="k">Databases</tspan>:<tspan class="d"> ........................... </tspan><tspan class="v">MongoDB, PostgreSQL</tspan></text>
+    <text class="l" x="460" y="290" style="animation-delay:1.19s"><tspan class="k">DevOps</tspan>:<tspan class="d"> ...................... </tspan><tspan class="v">Git, GitHub Actions, Vercel</tspan></text>
+    <text class="l" x="460" y="328" style="animation-delay:1.33s"><tspan class="h">- Currently</tspan><tspan class="d"> ----------------------------------------------</tspan></text>
+    <text class="l" x="460" y="347" style="animation-delay:1.40s"><tspan class="k">Building</tspan>:<tspan class="d"> .................. </tspan><tspan class="v">full-stack apps, idea -&gt; prod</tspan></text>
+    <text class="l" x="460" y="366" style="animation-delay:1.47s"><tspan class="k">Learning</tspan>:<tspan class="d"> ................. </tspan><tspan class="v">system design, payments, cloud</tspan></text>
+    <text class="l" x="460" y="404" style="animation-delay:1.61s"><tspan class="h">- GitHub Stats</tspan><tspan class="d"> -------------------------------------------</tspan></text>
+    <text class="l" x="460" y="423" style="animation-delay:1.68s"><tspan class="k">Repos</tspan>:<tspan class="d"> .................. </tspan><tspan class="v">1</tspan>  <tspan class="k">Stars</tspan>:<tspan class="d"> ................... </tspan><tspan class="v">0</tspan></text>
+    <text class="l" x="460" y="442" style="animation-delay:1.75s"><tspan class="k">Commits</tspan>:<tspan class="d"> ............... </tspan><tspan class="v">14</tspan>  <tspan class="k">Followers</tspan>:<tspan class="d"> ............... </tspan><tspan class="v">0</tspan></text>
+    <text class="l" x="30" y="498" style="animation-delay:2.02s"><tspan class="p">adarsh@github:~$</tspan> </text>
+  </g>
+  <g class="l" style="animation-delay:2.02s"><rect class="c" x="170.25" y="485" width="9" height="17"/></g>
+</svg>
