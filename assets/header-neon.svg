@@ -101,7 +101,7 @@
   </polyline>
 
   <!-- text -->
-  <text class="label" x="450" y="104" text-anchor="middle">&#8249; ADARSH &#8250;<animate attributeName="opacity" values="0;1" dur=".8s"/></text>
+  <text class="label" x="450" y="104" text-anchor="middle">&#8249; HI, I'M &#8250;<animate attributeName="opacity" values="0;1" dur=".8s"/></text>
   <text class="name" x="450" y="182" text-anchor="middle" filter="url(#soft)">Adarsh<animate attributeName="opacity" values="0;0;1" keyTimes="0;.25;1" dur="1.2s"/></text>
 
   <g>
@@ -112,5 +112,9 @@
     </line>
   </g>
 
-  <text class="sub" x="450" y="240" text-anchor="middle">Full Stack Developer &#183; Frontend + Backend<animate attributeName="opacity" values="0;0;1" keyTimes="0;.55;1" dur="1.6s"/></text>
+  <!-- rotating titles: each one shows for 3s of a 12s loop (first one stays visible if animation is off) -->
+  <text class="sub" x="450" y="240" text-anchor="middle" opacity="1">Full Stack Developer<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.04;.22;.25;1" dur="12s" begin="0s" repeatCount="indefinite"/></text>
+  <text class="sub" x="450" y="240" text-anchor="middle" opacity="0">Software Engineer<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.04;.22;.25;1" dur="12s" begin="3s" repeatCount="indefinite"/></text>
+  <text class="sub" x="450" y="240" text-anchor="middle" opacity="0">AI-Powered Web Applications<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.04;.22;.25;1" dur="12s" begin="6s" repeatCount="indefinite"/></text>
+  <text class="sub" x="450" y="240" text-anchor="middle" opacity="0">MERN &#183; Next.js &#183; Cloud<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.04;.22;.25;1" dur="12s" begin="9s" repeatCount="indefinite"/></text>
 </svg>
