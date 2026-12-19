@@ -9,8 +9,10 @@ const OUT = path.join(__dirname, "..", "assets", "room.svg");
 const W = 880;
 const H = 440;
 
-// edit these freely
-const NOW = ["building full-stack apps", "learning next.js + node"];
+// edit these freely (projects come from projects.json)
+const STACK = [["front", "react · next.js · tailwind"], ["back ", "node · express · rest"], ["db   ", "mongodb · postgresql"]];
+const PROJECTS = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "projects.json"), "utf8"));
+const TAGS = { live: ["[live]", C.green], building: ["[building]", C.cyan], next: ["[next]", C.yellow], planned: ["[planned]", C.violet] };
 const BOOKS = [
   ["JavaScript", "#f7df1e", 52], ["TypeScript", "#3178c6", 46], ["HTML", "#e34f26", 40],
   ["CSS", "#663399", 48], ["React", "#61dafb", 54], ["Node.js", "#5fa04e", 44],
@@ -38,12 +40,7 @@ async function getData() {
     }
   }
   commits.sort((a, b) => b.date.localeCompare(a.date));
-  const others = repos.filter((r) => r.name !== USER);
-  const projects = (others.length ? others : repos)
-    .sort((a, b) => b.stargazers_count - a.stargazers_count || b.pushed_at.localeCompare(a.pushed_at))
-    .slice(0, 3)
-    .map((r) => ({ name: r.name, stars: r.stargazers_count, lang: r.language || (r.name === USER ? "profile" : "") }));
-  return { commits: commits.slice(0, 6), projects };
+  return { commits: commits.slice(0, 6) };
 }
 
 // ---------- pixel helpers ----------
@@ -223,21 +220,25 @@ function screenLines(data) {
   const MAX = 36;
   const cut = (t, n) => (t.length > n ? t.slice(0, n - 1) + "…" : t);
   const prompt = (cmd) => [["$ ", C.green], [cmd, "#ffffff"]];
-  const lines = [prompt("whoami"), [["adarsh · full stack developer", C.text]], prompt("git log --oneline")];
+  const lines = [prompt("whoami"), [["adarsh - full stack developer", C.text]]];
+
+  lines.push(prompt("cat stack.txt"));
+  // third value = fixed x offset (px) so columns line up in any browser
+  STACK.forEach(([k, v]) => lines.push([[k.trim(), C.violet], [":", C.dim, 40], [v, C.text, 52]]));
+
+  lines.push(prompt("ls ~/projects"));
+  PROJECTS.forEach((p) => {
+    const [tag, col] = TAGS[p.status] || TAGS.planned;
+    lines.push([[cut(p.slug, 20), C.cyan], [tag, col, 134]]);
+    lines.push([["└", C.dim, 10], [cut(p.short, MAX - 4), C.dim, 22]]);
+  });
+
+  lines.push(prompt("git log --oneline -4"));
   if (data && data.commits.length) {
-    data.commits.forEach((c) => lines.push([[c.sha + " ", C.yellow], [cut(c.msg, MAX - 8), C.text]]));
+    data.commits.slice(0, 4).forEach((c) => lines.push([[c.sha + " ", C.yellow], [cut(c.msg, MAX - 8), C.text]]));
   } else {
     lines.push([["(fetching commits…)", C.dim]]);
   }
-  lines.push(prompt("ls ~/projects"));
-  if (data && data.projects.length) {
-    data.projects.forEach((p) => {
-      const left = cut(p.name, 18).padEnd(19);
-      lines.push([[left, C.violet], [`★${p.stars} `, C.yellow], [cut(p.lang, 12), C.dim]]);
-    });
-  }
-  lines.push(prompt("cat now.txt"));
-  NOW.forEach((n) => lines.push([["> ", C.cyan], [cut(n, MAX - 2), C.text]]));
   lines.push([["", C.text]]);
   return lines;
 }
@@ -249,9 +250,11 @@ function screen(data) {
   const block = lines.length * LH;
   const render = (offset) =>
     lines
-      .map((parts, i) => `<text x="${x}" y="${top + offset + i * LH}">${parts.map(([t, c]) => `<tspan fill="${c}">${esc(t)}</tspan>`).join("")}</text>`)
+      .map((parts, i) => `<text x="${x}" y="${top + offset + i * LH}">${parts
+        .map(([t, c, dx]) => `<tspan fill="${c}"${dx != null ? ` x="${x + dx}"` : ""}>${esc(t)}</tspan>`)
+        .join("")}</text>`)
       .join("");
-  return `<g clip-path="url(#scr)" font-family='${MONO}' font-size="11" xml:space="preserve">
+  return `<g clip-path="url(#scr)" font-family='${MONO}' font-size="11" xml:space="preserve" style="white-space:pre">
     <g>${render(0)}${render(block)}
       <animateTransform attributeName="transform" type="translate" values="0 0;0 -${block}" dur="${(lines.length * 1.4).toFixed(1)}s" repeatCount="indefinite"/></g>
   </g>
@@ -297,5 +300,5 @@ function build(data) {
     if (fs.existsSync(OUT)) return console.log("keeping the existing room");
   }
   fs.writeFileSync(OUT, build(data));
-  console.log("room updated", data ? `(${data.commits.length} commits, ${data.projects.length} projects)` : "(no data)");
+  console.log("room updated", data ? `(${data.commits.length} commits, ${PROJECTS.length} projects)` : "(no data)");
 })();
