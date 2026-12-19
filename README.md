@@ -20,6 +20,13 @@
   <img src="./assets/card.svg" width="100%" alt="adarsh@github neofetch card"/>
 </p>
 
+<!-- projects -->
+<img src="./assets/sec-projects.svg" width="100%" alt="projects"/>
+
+<p align="center">
+  <img src="./assets/projects.svg" width="100%" alt="AI Resume Builder, Custom URL Shortener, Healthcare Platform, 3D Developer Portfolio"/>
+</p>
+
 <!-- room -->
 <img src="./assets/sec-room.svg" width="100%" alt="my room"/>
 
@@ -28,8 +35,8 @@
 </p>
 
 <p align="center"><sub>
-  The neon sign is my name. The monitor scrolls my latest commits &amp; projects (refreshed every day),
-  the shelf holds a book for each language I use, and the duck helps me debug.
+  I build full-stack products end to end with Next.js, Node and MongoDB / PostgreSQL.
+  The screen shows my stack, what I'm building next and my latest commits, refreshed every day.
 </sub></p>
 
 <!-- stack -->
