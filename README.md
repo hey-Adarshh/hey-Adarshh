@@ -59,10 +59,8 @@ const adarsh = {
 ### 📊 GitHub stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=hey-Adarshh&theme=tokyonight&hide_border=true&background=0D1117&ring=A371F7&fire=1F6FEB&currStreakLabel=58A6FF" alt="streak"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hey-Adarshh&bg_color=0d1117&color=58a6ff&line=a371f7&point=ffffff&area=true&area_color=1f6feb&hide_border=true&custom_title=Contribution%20graph" width="100%" alt="activity graph"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=hey-Adarshh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=A371F7&custom_title=Adarsh's%20GitHub%20Stats" height="165" alt="stats"/>
+  <img src="https://streak-stats.demolab.com?user=hey-Adarshh&theme=tokyonight&hide_border=true&background=0D1117&ring=A371F7&fire=1F6FEB&currStreakLabel=58A6FF" height="165" alt="streak"/>
 </p>
 
 <p align="center">
