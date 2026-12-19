@@ -5,11 +5,9 @@ const path = require("path");
 
 const USER = "hey-Adarshh";
 const root = path.join(__dirname, "..");
-const ascii = fs
-  .readFileSync(path.join(root, "assets", "ascii.txt"), "utf8")
-  .replace(/\r/g, "")
-  .split("\n")
-  .filter((line, i, all) => !(i === all.length - 1 && line === ""));
+// rows of [text, colour] runs from make-ascii.py (colour null = use the card gradient)
+const ascii = JSON.parse(fs.readFileSync(path.join(root, "assets", "ascii.json"), "utf8")).rows;
+const runsToSvg = (runs) => runs.map(([t, c]) => (c ? `<tspan fill="${c}">${esc(t)}</tspan>` : esc(t))).join("");
 
 const WIDTH = 58; // chars per info line
 const FONT = 15;
@@ -17,6 +15,8 @@ const LH = 19; // line height
 const CHAR = 8.25; // approx monospace char width at 15px
 const TOP = 62;
 const INFO_X = 30 + 48 * CHAR + 34;
+const ASCII_FONT = 7.2; // ascii is denser than the info text so photos keep detail
+const ASCII_LH = 7.2;
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
@@ -80,21 +80,21 @@ function infoLines(s) {
   return [
     `<tspan class="h">adarsh</tspan><tspan class="d">@</tspan><tspan class="h">github</tspan><tspan class="d"> ${"-".repeat(WIDTH - 14)}</tspan>`,
     row("Role", "Full Stack Developer"),
+    row("Education", "B.Tech CSE, Chandigarh University"),
     row("Uptime", s ? uptime(s.created) : "-"),
     row("Host", "github.com/hey-Adarshh"),
-    row("Kernel", "JavaScript / TypeScript"),
     row("IDE", "VS Code"),
     "",
     row("Languages.Programming", "JavaScript, TypeScript"),
     row("Languages.Markup", "HTML, CSS, Markdown"),
     row("Frontend", "React, Next.js, Tailwind"),
-    row("Backend", "Node.js, Express, REST"),
+    row("Backend", "Node.js, Express, REST APIs"),
     row("Databases", "MongoDB, PostgreSQL"),
     row("DevOps", "Git, GitHub Actions, Vercel"),
     "",
     heading("- Currently"),
-    row("Building", "AI Resume Builder (next)"),
-    row("Learning", "Three.js, system design, AI"),
+    row("Building", "AI Resume Builder"),
+    row("Learning", "System Design, Cloud Architecture, Agentic AI"),
     "",
     heading("- GitHub Stats"),
     half("Repos", s ? s.repos : "-", 27) + "  " + half("Stars", s ? s.stars : "-", 28),
@@ -113,14 +113,15 @@ const THEMES = {
 function build(theme, stats) {
   const t = THEMES[theme];
   const info = infoLines(stats);
-  const rows = Math.max(ascii.length, info.length);
-  const promptY = TOP + rows * LH + 18;
+  const artTop = TOP - 6;
+  const blockH = Math.max(ascii.length * ASCII_LH, info.length * LH);
+  const promptY = TOP + blockH + 14;
   const height = promptY + 28;
   const width = Math.ceil(INFO_X + WIDTH * CHAR + 30);
 
   const art = ascii
     .map((line, i) =>
-      `<text class="l a" x="30" y="${TOP + i * LH}" style="animation-delay:${(i * 0.04).toFixed(2)}s">${esc(line)}</text>`)
+      `<text class="l a" x="30" y="${artTop + i * ASCII_LH}" style="animation-delay:${(i * 0.025).toFixed(3)}s">${runsToSvg(line)}</text>`)
     .join("\n    ");
   const lines = info
     .map((line, i) =>
@@ -132,7 +133,7 @@ function build(theme, stats) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}">
   <defs>
-    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="30" y1="${TOP}" x2="${30 + 48 * CHAR}" y2="${TOP + ascii.length * LH}">
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="30" y1="${TOP}" x2="${30 + 48 * CHAR}" y2="${artTop + ascii.length * ASCII_LH}">
       <stop offset="0" stop-color="${t.grad[0]}"/><stop offset=".55" stop-color="${t.grad[1]}"/><stop offset="1" stop-color="${t.grad[2]}"/>
     </linearGradient>
     <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
@@ -141,7 +142,7 @@ function build(theme, stats) {
   </defs>
   <style>
     text { font-family: Consolas, Menlo, Monaco, "DejaVu Sans Mono", "Courier New", monospace; font-size: ${FONT}px; fill: ${t.v}; white-space: pre; }
-    .a { fill: url(#g); }
+    .a { fill: url(#g); font-size: ${ASCII_FONT}px; }
     .k { fill: ${t.k}; } .v { fill: ${t.v}; } .d { fill: ${t.d}; } .h { fill: ${t.h}; font-weight: 700; }
     .t { fill: ${t.title}; font-size: 13px; }
     .p { fill: ${t.prompt}; font-weight: 700; }
