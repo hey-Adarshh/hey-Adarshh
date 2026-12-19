@@ -50,7 +50,7 @@
 <img src="./assets/sec-stats.svg" width="100%" alt="github stats"/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hey-Adarshh&show_icons=true&bg_color=0e0a2e&title_color=5ee7ff&icon_color=2ee6a8&text_color=c9d1ff&hide_border=true&border_radius=16&custom_title=Adarsh's%20GitHub%20Stats" height="165" alt="stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=hey-Adarshh&show_icons=true&hide_rank=true&hide=issues,contribs&bg_color=0e0a2e&title_color=5ee7ff&icon_color=2ee6a8&text_color=c9d1ff&hide_border=true&border_radius=16&custom_title=Adarsh's%20GitHub%20Stats" height="165" alt="stats"/>
   <img src="https://streak-stats.demolab.com?user=hey-Adarshh&background=0E0A2E&stroke=2E2766&ring=7C5CFF&fire=5EE7FF&currStreakNum=FFFFFF&sideNums=C9D1FF&currStreakLabel=5EE7FF&sideLabels=8F6BFF&dates=8B86B8&hide_border=true&border_radius=16" height="165" alt="streak"/>
 </p>
 
