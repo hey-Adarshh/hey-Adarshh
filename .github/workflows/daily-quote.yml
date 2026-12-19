@@ -21,9 +21,10 @@ jobs:
       - name: pick today's quote
         run: node scripts/update-quote.js
 
-      - name: refresh card + room
+      - name: refresh card, projects + room
         run: |
           node scripts/update-card.js
+          node scripts/update-projects.js
           node scripts/update-room.js
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
