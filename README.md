@@ -49,9 +49,9 @@ const adarsh = {
 ### 💬 Quote of the day
 
 <!--QUOTE:START-->
-> *"First, solve the problem. Then, write the code."*
+> *"The function of good software is to make the complex appear to be simple."*
 >
-> — **John Johnson**
+> — **Grady Booch**
 <!--QUOTE:END-->
 
 <sub>🔄 auto-updated every day by a GitHub Action</sub>
