@@ -65,6 +65,14 @@ const adarsh = {
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=hey-Adarshh&bg_color=0d1117&color=58a6ff&line=a371f7&point=ffffff&area=true&area_color=1f6feb&hide_border=true&custom_title=Contribution%20graph" width="100%" alt="activity graph"/>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hey-Adarshh/hey-Adarshh/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hey-Adarshh/hey-Adarshh/output/github-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/hey-Adarshh/hey-Adarshh/output/github-snake-dark.svg" alt="snake eating my contributions"/>
+  </picture>
+</p>
+
 <!-- footer -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a371f7,55:1f6feb,100:0d1117&height=120&section=footer" width="100%" alt="footer"/>
