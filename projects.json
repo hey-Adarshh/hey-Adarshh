@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "ai-resume-builder",
+    "name": "AI Resume Builder",
+    "status": "next",
+    "short": "ai resumes from a job post",
+    "pitch": "Free resume builder with pro templates and PDF export. Paste a job post and AI tailors your resume to it.",
+    "features": [
+      "Templates, live preview & one-click PDF download",
+      "Login to save, edit and share every resume",
+      "Pro: AI tailoring, ATS score & cover letters"
+    ],
+    "tech": ["Next.js", "Node", "MongoDB", "AI", "Razorpay"],
+    "link": ""
+  },
+  {
+    "slug": "url-shortener",
+    "name": "Custom URL Shortener",
+    "status": "planned",
+    "short": "links named your way",
+    "pitch": "Short links with names you choose, or hidden inside text, instead of random codes.",
+    "features": [
+      "Custom & sentence-style links, live availability",
+      "Link-in-text: rich copy + shareable message page",
+      "QR, click analytics & branded domains (Pro)"
+    ],
+    "tech": ["Next.js", "Node", "Redis", "PostgreSQL"],
+    "link": ""
+  },
+  {
+    "slug": "healthcare-platform",
+    "name": "Healthcare Platform",
+    "status": "planned",
+    "short": "kidney care + ai assistant",
+    "pitch": "Patient-first care: personal health profile, prescriptions, video OPD and an AI assistant.",
+    "features": [
+      "Patient login, records, prescriptions & live status",
+      "Nearby clinics & hospitals based on location",
+      "AI chatbot + leads synced to Salesforce"
+    ],
+    "tech": ["Next.js", "Node", "PostgreSQL", "Maps", "Salesforce"],
+    "link": ""
+  },
+  {
+    "slug": "3d-portfolio",
+    "name": "3D Developer Portfolio",
+    "status": "planned",
+    "short": "three.js + smooth motion",
+    "pitch": "An interactive portfolio: my journey, projects and stack, told through 3D and motion.",
+    "features": [
+      "Three.js 3D scene with smooth scroll animations",
+      "Journey timeline + case study for every project",
+      "Contact form, fast on mobile & desktop"
+    ],
+    "tech": ["Next.js", "Three.js", "GSAP", "Framer Motion"],
+    "link": ""
+  }
+]

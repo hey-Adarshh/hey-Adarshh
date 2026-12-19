@@ -8,6 +8,7 @@ const W = 880;
 
 const SECTIONS = {
   whoami: "WHOAMI",
+  projects: "PROJECTS",
   room: "MY ROOM",
   stack: "TECH STACK",
   quote: "QUOTE OF THE DAY",
