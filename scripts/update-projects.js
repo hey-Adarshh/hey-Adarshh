@@ -34,19 +34,21 @@ function wrap(text, max) {
 function tile(p, i) {
   const x = (i % 2) * (TW + GAP);
   const y = Math.floor(i / 2) * (TH + GAP);
-  const st = STATUS[p.status] || STATUS.planned;
-  const pillW = st.label.length * 8 + 22;
-  const pulse = p.status === "next" || p.status === "building"
+  // badge only once something is real: building or live
+  const st = STATUS[p.status];
+  const showPill = p.status === "building" || p.status === "live";
+  const pillW = st ? st.label.length * 8 + 22 : 0;
+  const pulse = p.status === "building"
     ? `<animate attributeName="opacity" values="1;.45;1" dur="2s" repeatCount="indefinite"/>` : "";
 
   let s = `<g transform="translate(${x} ${y})">
     <rect x="1" y="1" width="${TW - 2}" height="${TH - 2}" rx="14" fill="${C.bg}" stroke="url(#edge)" stroke-width="1.5" stroke-opacity=".75"/>
     <text x="22" y="40" font-family='${MONO}' font-size="13" fill="${C.dim}">${String(i + 1).padStart(2, "0")}</text>
     <text x="50" y="40" font-family='${SANS}' font-size="19" font-weight="800" fill="url(#title)">${esc(p.name)}</text>
-    <g>${pulse}
+    ${showPill ? `<g>${pulse}
       <rect x="${TW - pillW - 18}" y="22" width="${pillW}" height="24" rx="12" fill="${st.color}" fill-opacity=".12" stroke="${st.color}" stroke-opacity=".7"/>
       <text x="${TW - 18 - pillW / 2}" y="38.5" text-anchor="middle" font-family='${MONO}' font-size="11" font-weight="700" letter-spacing="1.5" fill="${st.color}">${st.label}</text>
-    </g>`;
+    </g>` : ""}`;
 
   wrap(p.pitch, 62).slice(0, 2).forEach((l, k) => {
     s += `<text x="22" y="${70 + k * 18}" font-family='${SANS}' font-size="13" fill="${C.text}">${esc(l)}</text>`;

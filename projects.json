@@ -3,54 +3,54 @@
     "slug": "ai-resume-builder",
     "name": "AI Resume Builder",
     "status": "next",
-    "short": "ai resumes from a job post",
-    "pitch": "Free resume builder with pro templates and PDF export. Paste a job post and AI tailors your resume to it.",
+    "short": "AI-tailored resumes, PDF export",
+    "pitch": "AI-powered resume platform: pro templates, live preview and PDF export, tailored to any job description by AI.",
     "features": [
-      "Templates, live preview & one-click PDF download",
-      "Login to save, edit and share every resume",
-      "Pro: AI tailoring, ATS score & cover letters"
+      "Professional templates, live preview & PDF export",
+      "Secure accounts to save, edit and share resumes",
+      "AI job-match tailoring, ATS scoring & cover letters"
     ],
     "tech": ["Next.js", "Node", "MongoDB", "AI", "Razorpay"],
     "link": ""
   },
   {
     "slug": "url-shortener",
-    "name": "Custom URL Shortener",
+    "name": "Smart Link Shortener",
     "status": "planned",
-    "short": "links named your way",
-    "pitch": "Short links with names you choose, or hidden inside text, instead of random codes.",
+    "short": "Branded links, click analytics",
+    "pitch": "Short links on your terms: custom branded aliases, links embedded in text and real-time click analytics.",
     "features": [
-      "Custom & sentence-style links, live availability",
-      "Link-in-text: rich copy + shareable message page",
-      "QR, click analytics & branded domains (Pro)"
+      "Custom aliases & readable, branded short links",
+      "Links embedded in text with shareable pages",
+      "QR codes, analytics & Redis-cached redirects"
     ],
     "tech": ["Next.js", "Node", "Redis", "PostgreSQL"],
     "link": ""
   },
   {
     "slug": "healthcare-platform",
-    "name": "Healthcare Platform",
+    "name": "Digital Healthcare Platform",
     "status": "planned",
-    "short": "kidney care + ai assistant",
-    "pitch": "Patient-first care: personal health profile, prescriptions, video OPD and an AI assistant.",
+    "short": "Patient portal, Video OPD, AI care",
+    "pitch": "End-to-end digital healthcare: secure patient portal, Video OPD consultations, e-prescriptions and an AI assistant.",
     "features": [
-      "Patient login, records, prescriptions & live status",
-      "Nearby clinics & hospitals based on location",
-      "AI chatbot + leads synced to Salesforce"
+      "Patient portal: records, e-prescriptions, live status",
+      "Video OPD consultations & location-based clinic finder",
+      "AI health assistant with Salesforce CRM integration"
     ],
-    "tech": ["Next.js", "Node", "PostgreSQL", "Maps", "Salesforce"],
+    "tech": ["Next.js", "Node", "PostgreSQL", "WebRTC", "Salesforce"],
     "link": ""
   },
   {
     "slug": "3d-portfolio",
     "name": "3D Developer Portfolio",
     "status": "planned",
-    "short": "three.js + smooth motion",
-    "pitch": "An interactive portfolio: my journey, projects and stack, told through 3D and motion.",
+    "short": "Interactive 3D, smooth motion",
+    "pitch": "An immersive developer portfolio with interactive 3D scenes, smooth motion and in-depth project case studies.",
     "features": [
-      "Three.js 3D scene with smooth scroll animations",
-      "Journey timeline + case study for every project",
-      "Contact form, fast on mobile & desktop"
+      "Interactive Three.js scenes & scroll-driven motion",
+      "Career journey timeline & detailed case studies",
+      "Contact form, optimised for mobile & desktop"
     ],
     "tech": ["Next.js", "Three.js", "GSAP", "Framer Motion"],
     "link": ""
