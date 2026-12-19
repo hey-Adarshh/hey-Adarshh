@@ -10,9 +10,14 @@ const W = 880;
 const H = 440;
 
 // edit these freely (projects come from projects.json)
-const STACK = [["front", "react · next.js · tailwind"], ["back ", "node · express · rest"], ["db   ", "mongodb · postgresql"]];
+const ABOUT = ["Full Stack Developer", "B.Tech CSE, Chandigarh University"];
+const SKILLS = [
+  ["Frontend", "React, Next.js, Tailwind"],
+  ["Backend", "Node.js, Express, REST"],
+  ["Database", "MongoDB, PostgreSQL"],
+  ["Learning", "Cloud, Agentic AI"],
+];
 const PROJECTS = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "projects.json"), "utf8"));
-const TAGS = { live: ["[live]", C.green], building: ["[building]", C.cyan], next: ["[next]", C.yellow], planned: ["[planned]", C.violet] };
 const BOOKS = [
   ["JavaScript", "#f7df1e", 52], ["TypeScript", "#3178c6", 46], ["HTML", "#e34f26", 40],
   ["CSS", "#663399", 48], ["React", "#61dafb", 54], ["Node.js", "#5fa04e", 44],
@@ -219,27 +224,28 @@ function chairRugPlantCat() {
 function screenLines(data) {
   const MAX = 36;
   const cut = (t, n) => (t.length > n ? t.slice(0, n - 1) + "…" : t);
-  const prompt = (cmd) => [["$ ", C.green], [cmd, "#ffffff"]];
-  const lines = [prompt("whoami"), [["adarsh - full stack developer", C.text]]];
+  // plain-English sections; third value = fixed x offset (px) so columns line up in any browser
+  const heading = (t) => [["▸ ", C.green], [t, C.cyan]];
+  const gap = [["", C.text]];
+  const lines = [heading("ABOUT ME")];
+  ABOUT.forEach((t, i) => lines.push([[t, i === 0 ? "#ffffff" : C.text]]));
 
-  lines.push(prompt("cat stack.txt"));
-  // third value = fixed x offset (px) so columns line up in any browser
-  STACK.forEach(([k, v]) => lines.push([[k.trim(), C.violet], [":", C.dim, 40], [v, C.text, 52]]));
+  lines.push(gap, heading("SKILLS"));
+  SKILLS.forEach(([k, v]) => lines.push([[k, C.violet], [v, C.text, 64]]));
 
-  lines.push(prompt("ls ~/projects"));
+  lines.push(gap, heading("PROJECTS"));
   PROJECTS.forEach((p) => {
-    const [tag, col] = TAGS[p.status] || TAGS.planned;
-    lines.push([[cut(p.slug, 20), C.cyan], [tag, col, 134]]);
-    lines.push([["└", C.dim, 10], [cut(p.short, MAX - 4), C.dim, 22]]);
+    lines.push([[cut(p.name, MAX), "#ffffff"]]);
+    lines.push([[cut(p.short, MAX - 2), C.dim, 10]]);
   });
 
-  lines.push(prompt("git log --oneline -4"));
+  lines.push(gap, heading("LATEST COMMITS"));
   if (data && data.commits.length) {
-    data.commits.slice(0, 4).forEach((c) => lines.push([[c.sha + " ", C.yellow], [cut(c.msg, MAX - 8), C.text]]));
+    data.commits.slice(0, 4).forEach((c) => lines.push([[c.sha, C.yellow], [cut(c.msg, MAX - 8), C.text, 50]]));
   } else {
-    lines.push([["(fetching commits…)", C.dim]]);
+    lines.push([["Loading…", C.dim]]);
   }
-  lines.push([["", C.text]]);
+  lines.push(gap);
   return lines;
 }
 
