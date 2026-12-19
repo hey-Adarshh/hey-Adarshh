@@ -22,6 +22,7 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake-neon.svg?palette=github-dark&color_snake=#5ee7ff&color_dots=#161340,#2e2766,#4b3aa8,#7c5cff,#5ee7ff
 
       - name: push to output branch
         uses: crazy-max/ghaction-github-pages@v4
