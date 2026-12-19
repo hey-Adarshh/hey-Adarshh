@@ -10,17 +10,18 @@ const W = 880;
 const H = 440;
 
 // edit these freely (projects come from projects.json)
-const ABOUT = ["Full Stack Developer", "B.Tech CSE, Chandigarh University"];
+const ABOUT = ["Full Stack Developer", "BE CSE, Chandigarh University"];
 const SKILLS = [
   ["Frontend", "React, Next.js, Tailwind"],
-  ["Backend", "Node.js, Express, REST"],
-  ["Database", "MongoDB, PostgreSQL"],
+  ["Backend", "Node.js, Express, PHP"],
+  ["Database", "Mongo, Postgres, Supabase"],
+  ["CMS", "Headless CMS"],
   ["Learning", "Cloud, Agentic AI"],
 ];
 const PROJECTS = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "projects.json"), "utf8"));
 const BOOKS = [
   ["JavaScript", "#f7df1e", 52], ["TypeScript", "#3178c6", 46], ["HTML", "#e34f26", 40],
-  ["CSS", "#663399", 48], ["React", "#61dafb", 54], ["Node.js", "#5fa04e", 44],
+  ["CSS", "#663399", 48], ["PHP", "#777bb4", 44], ["React", "#61dafb", 54], ["Node.js", "#5fa04e", 44],
   ["Express", "#c9d1ff", 38], ["MongoDB", "#47a248", 50], ["PostgreSQL", "#336791", 42],
 ];
 
@@ -146,8 +147,8 @@ function shelves() {
   let s = px(646, 172, 196, 8, "#5b3a6b") + px(656, 180, 6, 10, "#3d2752") + px(826, 180, 6, 10, "#3d2752");
   let x = 660;
   BOOKS.forEach(([, col, h]) => {
-    s += px(x, 172 - h, 17, h, col) + px(x, 172 - h + 6, 17, 3, "rgba(255,255,255,.35)") + px(x, 166, 17, 2, "rgba(0,0,0,.25)");
-    x += 19;
+    s += px(x, 172 - h, 15, h, col) + px(x, 172 - h + 6, 15, 3, "rgba(255,255,255,.35)") + px(x, 166, 15, 2, "rgba(0,0,0,.25)");
+    x += 17;
   });
   s += px(646, 262, 196, 8, "#5b3a6b") + px(656, 270, 6, 10, "#3d2752") + px(826, 270, 6, 10, "#3d2752");
   // rubber duck
@@ -227,7 +228,7 @@ function screenLines(data) {
   // plain-English sections; third value = fixed x offset (px) so columns line up in any browser
   const heading = (t) => [["▸ ", C.green], [t, C.cyan]];
   const gap = [["", C.text]];
-  const lines = [heading("ABOUT ME")];
+  const lines = [gap, heading("ABOUT ME"), gap];
   ABOUT.forEach((t, i) => lines.push([[t, i === 0 ? "#ffffff" : C.text]]));
 
   lines.push(gap, heading("SKILLS"));
