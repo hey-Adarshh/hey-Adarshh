@@ -2,7 +2,7 @@ name: daily refresh
 
 on:
   schedule:
-    - cron: "35 18 * * *" # 00:05 IST
+    - cron: "35 */6 * * *" # every 6h, incl. 00:05 IST for the new quote
   workflow_dispatch:
 
 permissions:
@@ -17,6 +17,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: profile picture -> ascii
+        run: |
+          pip install --quiet pillow
+          python scripts/make-ascii.py > /dev/null
 
       - name: pick today's quote
         run: node scripts/update-quote.js
