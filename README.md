@@ -17,19 +17,30 @@
 
 ---
 
-### 🧑‍💻 About me
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-light.svg"/>
+    <img src="./assets/card-dark.svg" width="100%" alt="adarsh@github neofetch card"/>
+  </picture>
+</p>
 
-```js
-const adarsh = {
-  role:      "Full Stack Developer",
-  frontend:  ["HTML", "CSS", "JavaScript", "React", "Next.js", "Tailwind"],
-  backend:   ["Node.js", "Express", "REST APIs"],
-  databases: ["MongoDB", "PostgreSQL"],
-  shipping:  ["Git", "GitHub Actions", "Vercel"],
-  currently: "building full-stack projects end to end, idea → live",
-  motto:     "make it work, make it right, make it fast",
-};
-```
+<h3>
+  About me
+  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="26" alt="wave"/>
+</h3>
+
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380" alt="coding"/>
+
+- 🔭 I build **full-stack web apps**, from idea → code → live in production
+- ⚛️ Frontend with **React, Next.js & Tailwind**, fast and SEO friendly
+- ⚙️ Backend with **Node.js & Express**, clean REST APIs
+- 🗄️ Data in **MongoDB & PostgreSQL**
+- 🚀 Ship with **Git, GitHub Actions & Vercel**
+- 🌱 Leveling up in **system design, payments & cloud**
+- ⚡ Fun fact: this profile **updates itself every day**
+
+<br clear="right"/>
 
 ### 🛠️ Tech stack
 
