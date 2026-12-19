@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=5EE7FF&center=true&vCenter=true&width=620&lines=Full+Stack+Developer+%F0%9F%9A%80;React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+Express;I+build+fast%2C+clean+%26+SEO-friendly+web+apps;From+idea+%E2%86%92+code+%E2%86%92+live+in+production" alt="typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=5EE7FF&center=true&vCenter=true&width=620&lines=Turning+ideas+into+production-ready+products;Next.js+%E2%80%A2+Node.js+%E2%80%A2+MongoDB+%E2%80%A2+PostgreSQL;Exploring+System+Design%2C+Cloud+%26+Agentic+AI;B.Tech+CSE+%40+Chandigarh+University" alt="typing intro"/>
 </p>
 
 <!-- whoami -->
