@@ -7,7 +7,7 @@ const out = path.join(__dirname, "..", "assets");
 const W = 880;
 
 const SECTIONS = {
-  whoami: "WHOAMI",
+  whoami: "ABOUT ME",
   projects: "PROJECTS",
   room: "MY ROOM",
   stack: "TECH STACK",

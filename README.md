@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=5EE7FF&center=true&vCenter=true&width=620&lines=Turning+ideas+into+production-ready+products;Next.js+%E2%80%A2+Node.js+%E2%80%A2+MongoDB+%E2%80%A2+PostgreSQL;Exploring+System+Design%2C+Cloud+%26+Agentic+AI;B.Tech+CSE+%40+Chandigarh+University" alt="typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=5EE7FF&center=true&vCenter=true&width=620&lines=Turning+ideas+into+production-ready+products;Next.js+%E2%80%A2+Node.js+%E2%80%A2+MongoDB+%E2%80%A2+PostgreSQL;Exploring+System+Design%2C+Cloud+%26+Agentic+AI;BE+CSE+%40+Chandigarh+University" alt="typing intro"/>
 </p>
 
-<!-- whoami -->
-<img src="./assets/sec-whoami.svg" width="100%" alt="whoami"/>
+<!-- about me -->
+<img src="./assets/sec-whoami.svg" width="100%" alt="about me"/>
 
 <p align="center">
   <img src="./assets/card.svg" width="100%" alt="adarsh@github neofetch card"/>
@@ -43,7 +43,7 @@
 <img src="./assets/sec-stack.svg" width="100%" alt="tech stack"/>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,nodejs,express,mongodb,postgres,prisma,git,github,githubactions,vercel,vscode,postman&perline=10&theme=dark" alt="tech stack"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,php,nodejs,express,mongodb,postgres,supabase,prisma,wordpress,git,github,githubactions,vercel,vscode,postman&perline=11&theme=dark" alt="tech stack"/>
 </p>
 
 <!-- quote -->

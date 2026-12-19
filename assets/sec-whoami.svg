@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="54" viewBox="0 0 880 54">
   <defs>
-    <linearGradient id="fl" x1="40" y1="0" x2="346.5" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="fl" x1="40" y1="0" x2="332.2" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#7c5cff" stop-opacity="0"/><stop offset="1" stop-color="#5ee7ff"/>
     </linearGradient>
-    <linearGradient id="fr" x1="533.5" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="fr" x1="547.8" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#5ee7ff"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
     </linearGradient>
     <filter id="g" x="-10%" y="-100%" width="120%" height="300%">
@@ -11,10 +11,10 @@
     </filter>
   </defs>
   <g filter="url(#g)">
-    <rect x="40" y="26" width="306.5" height="2" fill="url(#fl)"/>
-    <rect x="533.5" y="26" width="306.5" height="2" fill="url(#fr)"/>
-    <rect x="342.5" y="23" width="8" height="8" fill="#2ee6a8" transform="rotate(45 346.5 27)"/>
-    <rect x="529.5" y="23" width="8" height="8" fill="#2ee6a8" transform="rotate(45 533.5 27)"/>
-    <text x="440" y="32" text-anchor="middle" font-family='Consolas, Menlo, Monaco, "DejaVu Sans Mono", "Courier New", monospace' font-size="15" font-weight="700" letter-spacing="6" fill="#2ee6a8">‹ WHOAMI ›</text>
+    <rect x="40" y="26" width="292.2" height="2" fill="url(#fl)"/>
+    <rect x="547.8" y="26" width="292.20000000000005" height="2" fill="url(#fr)"/>
+    <rect x="328.2" y="23" width="8" height="8" fill="#2ee6a8" transform="rotate(45 332.2 27)"/>
+    <rect x="543.8" y="23" width="8" height="8" fill="#2ee6a8" transform="rotate(45 547.8 27)"/>
+    <text x="440" y="32" text-anchor="middle" font-family='Consolas, Menlo, Monaco, "DejaVu Sans Mono", "Courier New", monospace' font-size="15" font-weight="700" letter-spacing="6" fill="#2ee6a8">‹ ABOUT ME ›</text>
   </g>
 </svg>
