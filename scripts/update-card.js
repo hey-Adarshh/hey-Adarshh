@@ -1,5 +1,5 @@
 // builds the neofetch-style profile card (assets/card-dark.svg + card-light.svg)
-// ascii art comes from assets/ascii.txt (see make-ascii.py), stats from the github api
+// ascii art comes from assets/ascii.txt (see make-ascii.py), uptime from the github api, fun fact from facts.json
 const fs = require("fs");
 const path = require("path");
 
@@ -30,20 +30,7 @@ async function gh(url) {
 
 async function getStats() {
   const user = await gh(`/users/${USER}`);
-  const repos = await gh(`/users/${USER}/repos?per_page=100`);
-  let commits = "-";
-  try {
-    commits = (await gh(`/search/commits?q=author:${USER}`)).total_count;
-  } catch (e) {
-    console.log("commit count skipped:", e.message);
-  }
-  return {
-    repos: user.public_repos,
-    followers: user.followers,
-    stars: repos.reduce((sum, r) => sum + r.stargazers_count, 0),
-    commits,
-    created: new Date(user.created_at),
-  };
+  return { created: new Date(user.created_at) };
 }
 
 function uptime(since) {
@@ -68,11 +55,26 @@ const row = (key, value) => {
   const dots = Math.max(2, WIDTH - key.length - String(value).length - 3);
   return `<tspan class="k">${esc(key)}</tspan>:<tspan class="d"> ${".".repeat(dots)} </tspan><tspan class="v">${esc(value)}</tspan>`;
 };
-// two short stats on one line
-const half = (key, value, width) => {
-  const dots = Math.max(2, width - key.length - String(value).length - 3);
-  return `<tspan class="k">${esc(key)}</tspan>:<tspan class="d"> ${".".repeat(dots)} </tspan><tspan class="v">${esc(value)}</tspan>`;
-};
+// one fact per day from facts.json, flips at midnight IST like the quote
+function todaysFact() {
+  const facts = JSON.parse(fs.readFileSync(path.join(root, "facts.json"), "utf8"));
+  const day = Math.floor((Date.now() + 5.5 * 60 * 60 * 1000) / 86400000);
+  return facts[day % facts.length];
+}
+function wrap(text, max) {
+  const lines = [];
+  let line = "";
+  for (const word of text.split(" ")) {
+    if (line && (line + " " + word).length > max) {
+      lines.push(line);
+      line = word;
+    } else {
+      line = line ? line + " " + word : word;
+    }
+  }
+  if (line) lines.push(line);
+  return lines;
+}
 const heading = (title) =>
   `<tspan class="h">${esc(title)}</tspan><tspan class="d"> ${"-".repeat(WIDTH - title.length - 1)}</tspan>`;
 
@@ -85,21 +87,19 @@ function infoLines(s) {
     row("Host", "github.com/hey-Adarshh"),
     row("IDE", "VS Code"),
     "",
-    row("Languages.Programming", "JavaScript, TypeScript, PHP"),
-    row("Languages.Markup", "HTML, CSS, Markdown"),
-    row("Frontend", "React, Next.js, Tailwind"),
+    row("Languages", "JavaScript, TypeScript, PHP"),
+    row("Frontend", "HTML, CSS, React, Next.js, Tailwind"),
     row("Backend", "Node.js, Express, REST APIs"),
     row("Databases", "MongoDB, PostgreSQL, Supabase"),
     row("CMS", "Headless CMS, Theme & Plugin Dev"),
-    row("DevOps", "Git, GitHub Actions, Vercel"),
+    row("Version Control", "Git, GitHub"),
     "",
     heading("- Currently"),
     row("Building", "AI Resume Builder"),
     row("Learning", "System Design, Cloud Architecture, Agentic AI"),
     "",
-    heading("- GitHub Stats"),
-    half("Repos", s ? s.repos : "-", 27) + "  " + half("Stars", s ? s.stars : "-", 28),
-    half("Commits", s ? s.commits : "-", 27) + "  " + half("Followers", s ? s.followers : "-", 28),
+    heading("- Fun Fact of the Day"),
+    ...wrap(todaysFact(), WIDTH).map((l) => `<tspan class="v">${esc(l)}</tspan>`),
   ];
 }
 
@@ -179,5 +179,5 @@ function build(theme, stats) {
     }
   }
   fs.writeFileSync(path.join(root, "assets", "card.svg"), build("neon", stats));
-  console.log("card updated", stats ? `(${stats.repos} repos, ${stats.commits} commits)` : "(no stats)");
+  console.log("card updated");
 })();
