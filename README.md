@@ -17,7 +17,7 @@
 <img src="./assets/sec-whoami.svg" width="100%" alt="about me"/>
 
 <p align="center">
-  <img src="./assets/card.svg" width="100%" alt="adarsh@github neofetch card"/>
+  <img src="./assets/card.svg?v=2" width="100%" alt="adarsh@github neofetch card"/>
 </p>
 
 <!-- projects -->
