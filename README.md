@@ -35,8 +35,9 @@
 </p>
 
 <p align="center"><sub>
-  I build full-stack products end to end with Next.js, Node and MongoDB / PostgreSQL.
-  The screen shows my stack, what I'm building next and my latest commits, refreshed every day.
+  Hey, I'm Adarsh 👋 welcome to my room.<br/>
+  I take ideas from a blank file to a live product: the screens, the server, the database and the deploy.<br/>
+  That monitor on my desk updates itself every day with what I'm building and my latest commits.
 </sub></p>
 
 <!-- stack -->
