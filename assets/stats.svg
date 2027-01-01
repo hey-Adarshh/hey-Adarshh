@@ -12,13 +12,13 @@
   <g font-family='Consolas, Menlo, Monaco, "DejaVu Sans Mono", "Courier New", monospace' font-size="14">
     <text x="32" y="76" fill="#8f6bff">Commits (last year)</text>
     <line x1="199.70000000000002" y1="72" x2="430.4" y2="72" stroke="#2e2766" stroke-dasharray="2 4"/>
-    <text x="463" y="76" text-anchor="end" fill="#c9d1ff" font-weight="700">42</text>
+    <text x="463" y="76" text-anchor="end" fill="#c9d1ff" font-weight="700">40</text>
     <text x="32" y="99" fill="#8f6bff">Pull Requests</text>
     <line x1="149.9" y1="95" x2="438.7" y2="95" stroke="#2e2766" stroke-dasharray="2 4"/>
     <text x="463" y="99" text-anchor="end" fill="#c9d1ff" font-weight="700">0</text>
     <text x="32" y="122" fill="#8f6bff">Public Repos</text>
     <line x1="141.60000000000002" y1="118" x2="438.7" y2="118" stroke="#2e2766" stroke-dasharray="2 4"/>
-    <text x="463" y="122" text-anchor="end" fill="#c9d1ff" font-weight="700">2</text>
+    <text x="463" y="122" text-anchor="end" fill="#c9d1ff" font-weight="700">1</text>
     <text x="32" y="145" fill="#8f6bff">Stars Earned</text>
     <line x1="141.60000000000002" y1="141" x2="438.7" y2="141" stroke="#2e2766" stroke-dasharray="2 4"/>
     <text x="463" y="145" text-anchor="end" fill="#c9d1ff" font-weight="700">0</text>
